@@ -1,4 +1,4 @@
-# Spend Report Data Cleaning (SRDC)
+# Spend Report Data Cleaning
 
 A Django REST API service that performs AI-assisted spend report data cleaning — normalizing manufacturer names and processing invoice/PO header records. It runs as a persistent background service triggered via HTTP POST from internal Azure services.
 
